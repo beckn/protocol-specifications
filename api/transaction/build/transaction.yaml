@@ -882,7 +882,7 @@ components:
           items:
             $ref: '#/components/schemas/Provider'
         exp:
-          description: Timestamp after which catalog will expire
+          description: 'Absolute expiry of this catalog, as an RFC 3339 date-time (for example, 2027-01-01T00:00:00Z). The catalog is not valid after this instant. Use `exp` for a fixed point in time; use `ttl` for a duration.'
           type: string
           format: date-time
         ttl:
